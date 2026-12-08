@@ -1,0 +1,64 @@
+
+name: Paper trading (private)
+
+on:
+  workflow_dispatch:
+    inputs:
+      submit_paper:
+        description: 'Allow simulated orders (also requires repository variable YES)'
+        type: boolean
+        default: false
+  schedule:
+    - cron: '47 14,18,22 * * 1-5'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: paper-trading-single-runner
+  cancel-in-progress: false
+
+jobs:
+  paper:
+    if: github.event.repository.private == true && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+
+      - name: Local checks
+        run: |
+          python cloud_runner.py --self-test
+          python run_pipeline.py --self-test
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+
+      - name: Run private paper pipeline
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ALPACA_API_KEY: ${{ secrets.ALPACA_API_KEY }}
+          ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
+          ENABLE_PAPER_TRADING: ${{ vars.ENABLE_PAPER_TRADING }}
+          PAPER_KILL_SWITCH: ${{ vars.PAPER_KILL_SWITCH }}
+          SUBMIT_REQUESTED: ${{ github.event_name == 'schedule' || inputs.submit_paper == true }}
+        run: |
+          set -euo pipefail
+          test -n "$ALPACA_API_KEY" && test -n "$ALPACA_SECRET_KEY"
+          if [ "$SUBMIT_REQUESTED" = 'true' ] && [ "$ENABLE_PAPER_TRADING" = 'YES' ] && [ "$PAPER_KILL_SWITCH" = 'OFF' ]; then
+            python cloud_runner.py --submit-paper --out run_output
+          else
+            python cloud_runner.py --out run_output
+          fi
