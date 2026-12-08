@@ -1,0 +1,7 @@
+numpy>=1.26,<3
+pandas>=2.2,<3
+requests>=2.32,<3
+pyarrow>=16,<24
+scikit-learn>=1.5,<2
+cvxpy>=1.6,<2
+clarabel>=0.9,<1
