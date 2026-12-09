@@ -1,230 +1,337 @@
 {
   "account_tag": "f0536a267733f6be9333d06010f271f436e4404789eaef7cd542833763afd8cb",
-  "cash": 100000.0,
-  "positions": {},
-  "last_session": null,
-  "pending": {
-    "meta": {
-      "signal_date": "2026-12-07",
-      "next_session": "2026-12-08",
-      "next_open": "2026-12-08T09:30:00-05:00",
-      "snapshot_utc": "2026-12-08T03:21:40.887469+00:00"
+  "cash": 8495.216417788004,
+  "positions": {
+    "AAPL": {
+      "qty": 14,
+      "id": "b0b6dd9d-8b9b-48a9-ba46-b9d54906e415"
     },
-    "signal_hash": "dcd2bf9e8832df6b0c60590caffc4b6d509bf7a918858996fd5cb131e022b910",
-    "nav": 100000.0,
-    "orders": [
-      {
-        "symbol": "AAPL",
-        "asset_id": "b0b6dd9d-8b9b-48a9-ba46-b9d54906e415",
-        "side": "buy",
-        "qty": 14,
-        "limit_price": 352.96,
-        "reference_price": 349.46,
-        "adv20": 14958174575.654087,
-        "target_weight": 0.0503090254643433,
-        "client_order_id": "dtl-paper-20261208-3f33b84e7f410ad897d9f97a",
-        "attempted": true,
-        "skipped": false,
-        "observed": null
-      },
-      {
-        "symbol": "BIL",
-        "asset_id": "d46254d7-ab54-4715-ac7a-4a7bfd640416",
-        "side": "buy",
-        "qty": 81,
-        "limit_price": 92.37,
-        "reference_price": 91.45,
-        "adv20": 1227852132.5388358,
-        "target_weight": 0.07499999955602349,
-        "client_order_id": "dtl-paper-20261208-8a2bdfbe4da61c59768bfd96",
-        "attempted": true,
-        "skipped": false,
-        "observed": null
-      },
-      {
-        "symbol": "BOXX",
-        "asset_id": "271267fe-c160-4290-a554-6667e9db4176",
-        "side": "buy",
-        "qty": 62,
-        "limit_price": 120.53,
-        "reference_price": 119.33,
-        "adv20": 495126208.7973007,
-        "target_weight": 0.07499999954934677,
-        "client_order_id": "dtl-paper-20261208-9f2945c04552fd5d8591f291",
-        "attempted": true,
-        "skipped": false,
-        "observed": null
-      },
-      {
-        "symbol": "CLMB",
-        "asset_id": "debcece6-c026-48d5-a115-bbf0588c87f2",
-        "side": "buy",
-        "qty": 165,
-        "limit_price": 45.29,
-        "reference_price": 44.84,
-        "adv20": 7746656.028020251,
-        "target_weight": 0.07499999963889988,
-        "client_order_id": "dtl-paper-20261208-726beaab5bf5634207ff3f52",
-        "attempted": true,
-        "skipped": false,
-        "observed": null
-      },
-      {
-        "symbol": "JAAA",
-        "asset_id": "21d46ab6-d448-4988-ad7b-3631c7ee3d5f",
-        "side": "buy",
-        "qty": 146,
-        "limit_price": 51.04,
-        "reference_price": 50.53,
-        "adv20": 402283688.2968267,
-        "target_weight": 0.07499999954616265,
-        "client_order_id": "dtl-paper-20261208-5ea1c7a7d30ecaeb69dcfe62",
-        "attempted": true,
-        "skipped": false,
-        "observed": null
-      },
-      {
-        "symbol": "JAKK",
-        "asset_id": "7e8348b1-8a2d-4538-85e0-1379f5911fea",
-        "side": "buy",
-        "qty": 228,
-        "limit_price": 32.76,
-        "reference_price": 32.43,
-        "adv20": 6661832.11132255,
-        "target_weight": 0.07499999985334545,
-        "client_order_id": "dtl-paper-20261208-91d4169bd7fdf059b2ef6d2f",
-        "attempted": true,
-        "skipped": false,
-        "observed": null
-      },
-      {
-        "symbol": "JPST",
-        "asset_id": "db7126d9-6de2-4f80-8b97-f1a420e7ca2b",
-        "side": "buy",
-        "qty": 147,
-        "limit_price": 50.75,
-        "reference_price": 50.24,
-        "adv20": 366972703.124019,
-        "target_weight": 0.07499999956480462,
-        "client_order_id": "dtl-paper-20261208-69ee5cafb638b3801c778e0f",
-        "attempted": true,
-        "skipped": false,
-        "observed": null
-      },
-      {
-        "symbol": "LQD",
-        "asset_id": "156ef25a-8530-43ae-924c-c0b829b70429",
-        "side": "buy",
-        "qty": 22,
-        "limit_price": 104.25,
-        "reference_price": 103.21,
-        "adv20": 2645444380.4612074,
-        "target_weight": 0.023190976397852704,
-        "client_order_id": "dtl-paper-20261208-5ed03af37dd46f2dfedd4dfe",
-        "attempted": true,
-        "skipped": false,
-        "observed": null
-      },
-      {
-        "symbol": "MINT",
-        "asset_id": "d7e3921a-8c21-4817-b06f-58034844ae11",
-        "side": "buy",
-        "qty": 73,
-        "limit_price": 101.44,
-        "reference_price": 100.43,
-        "adv20": 176733359.62399054,
-        "target_weight": 0.07499999955915934,
-        "client_order_id": "dtl-paper-20261208-c22b6410fdea4fcc6b8a2e31",
-        "attempted": true,
-        "skipped": false,
-        "observed": null
-      },
-      {
-        "symbol": "SGOV",
-        "asset_id": "cd82c823-09bd-4bdf-b38b-54304aae7d16",
-        "side": "buy",
-        "qty": 73,
-        "limit_price": 101.48,
-        "reference_price": 100.47,
-        "adv20": 2785328720.1653986,
-        "target_weight": 0.07499999955482246,
-        "client_order_id": "dtl-paper-20261208-a86e3407e50fb02d53eb0f53",
-        "attempted": true,
-        "skipped": false,
-        "observed": null
-      },
-      {
-        "symbol": "SHV",
-        "asset_id": "177b13cd-3b53-4a2c-8920-6daa36a9c5d4",
-        "side": "buy",
-        "qty": 67,
-        "limit_price": 111.19,
-        "reference_price": 110.08,
-        "adv20": 419484649.0033711,
-        "target_weight": 0.07499999955680942,
-        "client_order_id": "dtl-paper-20261208-22d64a63ee1abeeda70772ba",
-        "attempted": true,
-        "skipped": false,
-        "observed": null
-      },
-      {
-        "symbol": "SPCG",
-        "asset_id": "f39d02a6-4dab-4bcf-864d-22501a643713",
-        "side": "buy",
-        "qty": 176,
-        "limit_price": 16.83,
-        "reference_price": 16.66,
-        "adv20": 15412282.614029149,
-        "target_weight": 0.029732489867288027,
-        "client_order_id": "dtl-paper-20261208-cb0f087067a01a15ec097634",
-        "attempted": true,
-        "skipped": false,
-        "observed": null
-      },
-      {
-        "symbol": "USFR",
-        "asset_id": "6bc1dd2b-77cd-40fd-810a-18a3a36eabd7",
-        "side": "buy",
-        "qty": 147,
-        "limit_price": 50.95,
-        "reference_price": 50.44,
-        "adv20": 367169427.6400895,
-        "target_weight": 0.07499999955218507,
-        "client_order_id": "dtl-paper-20261208-f318ab4d2f06a64dc85bde77",
-        "attempted": true,
-        "skipped": false,
-        "observed": null
-      },
-      {
-        "symbol": "VBIL",
-        "asset_id": "9ec6f493-c942-4c4f-9c0b-f46301d83679",
-        "side": "buy",
-        "qty": 98,
-        "limit_price": 76.35,
-        "reference_price": 75.59,
-        "adv20": 377296782.2742508,
-        "target_weight": 0.07499999955396375,
-        "client_order_id": "dtl-paper-20261208-cce9e6a51a34de3d974b2bb5",
-        "attempted": true,
-        "skipped": false,
-        "observed": null
-      },
-      {
-        "symbol": "WCBR",
-        "asset_id": "fe479de8-966d-4da8-858d-03d93496fe30",
-        "side": "buy",
-        "qty": 131,
-        "limit_price": 53.12,
-        "reference_price": 52.59,
-        "adv20": 9622409.6586697,
-        "target_weight": 0.06976748696001239,
-        "client_order_id": "dtl-paper-20261208-7043c466dc7e833be046e59c",
-        "attempted": true,
-        "skipped": false,
-        "observed": null
-      }
-    ],
-    "buys_sized": true
+    "BIL": {
+      "qty": 81,
+      "id": "d46254d7-ab54-4715-ac7a-4a7bfd640416"
+    },
+    "BOXX": {
+      "qty": 62,
+      "id": "271267fe-c160-4290-a554-6667e9db4176"
+    },
+    "CLMB": {
+      "qty": 165,
+      "id": "debcece6-c026-48d5-a115-bbf0588c87f2"
+    },
+    "JAAA": {
+      "qty": 146,
+      "id": "21d46ab6-d448-4988-ad7b-3631c7ee3d5f"
+    },
+    "JAKK": {
+      "qty": 228,
+      "id": "7e8348b1-8a2d-4538-85e0-1379f5911fea"
+    },
+    "JPST": {
+      "qty": 147,
+      "id": "db7126d9-6de2-4f80-8b97-f1a420e7ca2b"
+    },
+    "LQD": {
+      "qty": 22,
+      "id": "156ef25a-8530-43ae-924c-c0b829b70429"
+    },
+    "MINT": {
+      "qty": 73,
+      "id": "d7e3921a-8c21-4817-b06f-58034844ae11"
+    },
+    "SGOV": {
+      "qty": 73,
+      "id": "cd82c823-09bd-4bdf-b38b-54304aae7d16"
+    },
+    "SHV": {
+      "qty": 67,
+      "id": "177b13cd-3b53-4a2c-8920-6daa36a9c5d4"
+    },
+    "SPCG": {
+      "qty": 176,
+      "id": "f39d02a6-4dab-4bcf-864d-22501a643713"
+    },
+    "USFR": {
+      "qty": 147,
+      "id": "6bc1dd2b-77cd-40fd-810a-18a3a36eabd7"
+    },
+    "VBIL": {
+      "qty": 98,
+      "id": "9ec6f493-c942-4c4f-9c0b-f46301d83679"
+    }
   },
-  "version": 1
+  "last_session": "2026-12-08",
+  "pending": null,
+  "version": 1,
+  "last_orders": [
+    {
+      "symbol": "AAPL",
+      "asset_id": "b0b6dd9d-8b9b-48a9-ba46-b9d54906e415",
+      "side": "buy",
+      "qty": 14,
+      "limit_price": 352.96,
+      "reference_price": 349.46,
+      "adv20": 14958174575.654087,
+      "target_weight": 0.0503090254643433,
+      "client_order_id": "dtl-paper-20261208-3f33b84e7f410ad897d9f97a",
+      "attempted": true,
+      "skipped": false,
+      "observed": {
+        "status": "filled",
+        "filled_qty": 14,
+        "filled_avg_price": 350.63
+      }
+    },
+    {
+      "symbol": "BIL",
+      "asset_id": "d46254d7-ab54-4715-ac7a-4a7bfd640416",
+      "side": "buy",
+      "qty": 81,
+      "limit_price": 92.37,
+      "reference_price": 91.45,
+      "adv20": 1227852132.5388358,
+      "target_weight": 0.07499999955602349,
+      "client_order_id": "dtl-paper-20261208-8a2bdfbe4da61c59768bfd96",
+      "attempted": true,
+      "skipped": false,
+      "observed": {
+        "status": "filled",
+        "filled_qty": 81,
+        "filled_avg_price": 91.46
+      }
+    },
+    {
+      "symbol": "BOXX",
+      "asset_id": "271267fe-c160-4290-a554-6667e9db4176",
+      "side": "buy",
+      "qty": 62,
+      "limit_price": 120.53,
+      "reference_price": 119.33,
+      "adv20": 495126208.7973007,
+      "target_weight": 0.07499999954934677,
+      "client_order_id": "dtl-paper-20261208-9f2945c04552fd5d8591f291",
+      "attempted": true,
+      "skipped": false,
+      "observed": {
+        "status": "filled",
+        "filled_qty": 62,
+        "filled_avg_price": 119.34
+      }
+    },
+    {
+      "symbol": "CLMB",
+      "asset_id": "debcece6-c026-48d5-a115-bbf0588c87f2",
+      "side": "buy",
+      "qty": 165,
+      "limit_price": 45.29,
+      "reference_price": 44.84,
+      "adv20": 7746656.028020251,
+      "target_weight": 0.07499999963889988,
+      "client_order_id": "dtl-paper-20261208-726beaab5bf5634207ff3f52",
+      "attempted": true,
+      "skipped": false,
+      "observed": {
+        "status": "filled",
+        "filled_qty": 165,
+        "filled_avg_price": 45.0
+      }
+    },
+    {
+      "symbol": "JAAA",
+      "asset_id": "21d46ab6-d448-4988-ad7b-3631c7ee3d5f",
+      "side": "buy",
+      "qty": 146,
+      "limit_price": 51.04,
+      "reference_price": 50.53,
+      "adv20": 402283688.2968267,
+      "target_weight": 0.07499999954616265,
+      "client_order_id": "dtl-paper-20261208-5ea1c7a7d30ecaeb69dcfe62",
+      "attempted": true,
+      "skipped": false,
+      "observed": {
+        "status": "filled",
+        "filled_qty": 146,
+        "filled_avg_price": 50.54
+      }
+    },
+    {
+      "symbol": "JAKK",
+      "asset_id": "7e8348b1-8a2d-4538-85e0-1379f5911fea",
+      "side": "buy",
+      "qty": 228,
+      "limit_price": 32.76,
+      "reference_price": 32.43,
+      "adv20": 6661832.11132255,
+      "target_weight": 0.07499999985334545,
+      "client_order_id": "dtl-paper-20261208-91d4169bd7fdf059b2ef6d2f",
+      "attempted": true,
+      "skipped": false,
+      "observed": {
+        "status": "filled",
+        "filled_qty": 228,
+        "filled_avg_price": 32.748685
+      }
+    },
+    {
+      "symbol": "JPST",
+      "asset_id": "db7126d9-6de2-4f80-8b97-f1a420e7ca2b",
+      "side": "buy",
+      "qty": 147,
+      "limit_price": 50.75,
+      "reference_price": 50.24,
+      "adv20": 366972703.124019,
+      "target_weight": 0.07499999956480462,
+      "client_order_id": "dtl-paper-20261208-69ee5cafb638b3801c778e0f",
+      "attempted": true,
+      "skipped": false,
+      "observed": {
+        "status": "filled",
+        "filled_qty": 147,
+        "filled_avg_price": 50.25
+      }
+    },
+    {
+      "symbol": "LQD",
+      "asset_id": "156ef25a-8530-43ae-924c-c0b829b70429",
+      "side": "buy",
+      "qty": 22,
+      "limit_price": 104.25,
+      "reference_price": 103.21,
+      "adv20": 2645444380.4612074,
+      "target_weight": 0.023190976397852704,
+      "client_order_id": "dtl-paper-20261208-5ed03af37dd46f2dfedd4dfe",
+      "attempted": true,
+      "skipped": false,
+      "observed": {
+        "status": "filled",
+        "filled_qty": 22,
+        "filled_avg_price": 103.5
+      }
+    },
+    {
+      "symbol": "MINT",
+      "asset_id": "d7e3921a-8c21-4817-b06f-58034844ae11",
+      "side": "buy",
+      "qty": 73,
+      "limit_price": 101.44,
+      "reference_price": 100.43,
+      "adv20": 176733359.62399054,
+      "target_weight": 0.07499999955915934,
+      "client_order_id": "dtl-paper-20261208-c22b6410fdea4fcc6b8a2e31",
+      "attempted": true,
+      "skipped": false,
+      "observed": {
+        "status": "filled",
+        "filled_qty": 73,
+        "filled_avg_price": 100.45
+      }
+    },
+    {
+      "symbol": "SGOV",
+      "asset_id": "cd82c823-09bd-4bdf-b38b-54304aae7d16",
+      "side": "buy",
+      "qty": 73,
+      "limit_price": 101.48,
+      "reference_price": 100.47,
+      "adv20": 2785328720.1653986,
+      "target_weight": 0.07499999955482246,
+      "client_order_id": "dtl-paper-20261208-a86e3407e50fb02d53eb0f53",
+      "attempted": true,
+      "skipped": false,
+      "observed": {
+        "status": "filled",
+        "filled_qty": 73,
+        "filled_avg_price": 100.49
+      }
+    },
+    {
+      "symbol": "SHV",
+      "asset_id": "177b13cd-3b53-4a2c-8920-6daa36a9c5d4",
+      "side": "buy",
+      "qty": 67,
+      "limit_price": 111.19,
+      "reference_price": 110.08,
+      "adv20": 419484649.0033711,
+      "target_weight": 0.07499999955680942,
+      "client_order_id": "dtl-paper-20261208-22d64a63ee1abeeda70772ba",
+      "attempted": true,
+      "skipped": false,
+      "observed": {
+        "status": "filled",
+        "filled_qty": 67,
+        "filled_avg_price": 110.1
+      }
+    },
+    {
+      "symbol": "SPCG",
+      "asset_id": "f39d02a6-4dab-4bcf-864d-22501a643713",
+      "side": "buy",
+      "qty": 176,
+      "limit_price": 16.83,
+      "reference_price": 16.66,
+      "adv20": 15412282.614029149,
+      "target_weight": 0.029732489867288027,
+      "client_order_id": "dtl-paper-20261208-cb0f087067a01a15ec097634",
+      "attempted": true,
+      "skipped": false,
+      "observed": {
+        "status": "filled",
+        "filled_qty": 176,
+        "filled_avg_price": 16.449432
+      }
+    },
+    {
+      "symbol": "USFR",
+      "asset_id": "6bc1dd2b-77cd-40fd-810a-18a3a36eabd7",
+      "side": "buy",
+      "qty": 147,
+      "limit_price": 50.95,
+      "reference_price": 50.44,
+      "adv20": 367169427.6400895,
+      "target_weight": 0.07499999955218507,
+      "client_order_id": "dtl-paper-20261208-f318ab4d2f06a64dc85bde77",
+      "attempted": true,
+      "skipped": false,
+      "observed": {
+        "status": "filled",
+        "filled_qty": 147,
+        "filled_avg_price": 50.44
+      }
+    },
+    {
+      "symbol": "VBIL",
+      "asset_id": "9ec6f493-c942-4c4f-9c0b-f46301d83679",
+      "side": "buy",
+      "qty": 98,
+      "limit_price": 76.35,
+      "reference_price": 75.59,
+      "adv20": 377296782.2742508,
+      "target_weight": 0.07499999955396375,
+      "client_order_id": "dtl-paper-20261208-cce9e6a51a34de3d974b2bb5",
+      "attempted": true,
+      "skipped": false,
+      "observed": {
+        "status": "filled",
+        "filled_qty": 98,
+        "filled_avg_price": 75.59
+      }
+    },
+    {
+      "symbol": "WCBR",
+      "asset_id": "fe479de8-966d-4da8-858d-03d93496fe30",
+      "side": "buy",
+      "qty": 131,
+      "limit_price": 53.12,
+      "reference_price": 52.59,
+      "adv20": 9622409.6586697,
+      "target_weight": 0.06976748696001239,
+      "client_order_id": "dtl-paper-20261208-7043c466dc7e833be046e59c",
+      "attempted": true,
+      "skipped": false,
+      "observed": {
+        "status": "expired",
+        "filled_qty": 0,
+        "filled_avg_price": 0.0
+      }
+    }
+  ]
 }
